@@ -1,0 +1,92 @@
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.exe
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.deps.json
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.runtimeconfig.json
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.dll
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.pdb
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.AssemblyInfoInputs.cache
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.AssemblyInfo.cs
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.csproj.CoreCompileInputs.cache
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.dll
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\refint\tpunosobreproductossucursal.dll
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.pdb
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.genruntimeconfig.cache
+C:\Users\LucasPC\Desktop\ProyectosNuevos\Facultad\C#\2doaño\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\ref\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.exe
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.deps.json
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.runtimeconfig.json
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.pdb
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.AssemblyInfoInputs.cache
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.AssemblyInfo.cs
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.csproj.CoreCompileInputs.cache
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\refint\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.pdb
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.genruntimeconfig.cache
+C:\Users\Eduar\OneDrive\Escritorio\tp1 porfesor moris LUCAS\tp1csharpvalidaciones\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\ref\tpunosobreproductossucursal.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.AssemblyInfoInputs.cache
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.AssemblyInfo.cs
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.csproj.CoreCompileInputs.cache
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\refint\tpunosobreproductossucursal.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.pdb
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.exe
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.deps.json
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.runtimeconfig.json
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.pdb
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\System.Data.SqlClient.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-arm64\native\sni.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x64\native\sni.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x86\native\sni.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.csproj.AssemblyReference.cache
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosob.D3DA5373.Up2Date
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.genruntimeconfig.cache
+C:\Users\LucasPC\Desktop\tp1csharp\tp1csharp\tpunosobreproductossucursal\obj\Debug\net9.0\ref\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.exe
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.deps.json
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.runtimeconfig.json
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\tpunosobreproductossucursal.pdb
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\Google.Protobuf.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\MySql.Data.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\System.Data.SqlClient.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\ZstdSharp.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x64\native\sni.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win-x86\native\sni.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.csproj.AssemblyReference.cache
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.AssemblyInfoInputs.cache
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.AssemblyInfo.cs
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.csproj.CoreCompileInputs.cache
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosob.D3DA5373.Up2Date
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\refint\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.pdb
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.genruntimeconfig.cache
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\ref\tpunosobreproductossucursal.dll
