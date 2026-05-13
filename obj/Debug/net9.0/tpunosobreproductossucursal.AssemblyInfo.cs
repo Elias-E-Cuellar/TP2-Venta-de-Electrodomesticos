@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tpunosobreproductossucursal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04e945914b2e600cc71be78c86d8f29cfb5b67c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("tpunosobreproductossucursal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tpunosobreproductossucursal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

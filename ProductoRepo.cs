@@ -17,9 +17,9 @@ namespace tienda
                 string tipo = p switch
                 {
                     Televisores => "Televisor",
-                    Heladeras => "Heladera",
-                    Lavarropas => "Lavarropas",
-                    _ => throw new Exception("Tipo de producto desconocido.")
+                    Heladeras   => "Heladera",
+                    Lavarropas  => "Lavarropas",
+                    _           => throw new Exception("Tipo de producto desconocido.")
                 };
 
                 var cmd = new MySqlCommand(@"
@@ -58,7 +58,7 @@ namespace tienda
                 cmd = new MySqlCommand(@"
                     INSERT INTO Televisor (ProductoId, Pulgadas, TipoPantalla)
                     VALUES (@id, @pul, @tip)", conn, tran);
-                cmd.Parameters.AddWithValue("@id", productoId);
+                cmd.Parameters.AddWithValue("@id",  productoId);
                 cmd.Parameters.AddWithValue("@pul", tv.Pulgadas);
                 cmd.Parameters.AddWithValue("@tip", tv.TipoPantalla);
             }
@@ -67,7 +67,7 @@ namespace tienda
                 cmd = new MySqlCommand(@"
                     INSERT INTO Heladera (ProductoId, CapacidadL, Tipo)
                     VALUES (@id, @cap, @tip)", conn, tran);
-                cmd.Parameters.AddWithValue("@id", productoId);
+                cmd.Parameters.AddWithValue("@id",  productoId);
                 cmd.Parameters.AddWithValue("@cap", h.CapacidadL);
                 cmd.Parameters.AddWithValue("@tip", h.Tipo);
             }
@@ -76,7 +76,7 @@ namespace tienda
                 cmd = new MySqlCommand(@"
                     INSERT INTO Lavarropas (ProductoId, Carga, Tipo)
                     VALUES (@id, @car, @tip)", conn, tran);
-                cmd.Parameters.AddWithValue("@id", productoId);
+                cmd.Parameters.AddWithValue("@id",  productoId);
                 cmd.Parameters.AddWithValue("@car", l.Carga);
                 cmd.Parameters.AddWithValue("@tip", l.Tipo);
             }
@@ -117,7 +117,7 @@ namespace tienda
                     case "Televisor":
                         p = new Televisores
                         {
-                            Pulgadas = Convert.ToInt32(reader["Pulgadas"]),
+                            Pulgadas     = Convert.ToInt32(reader["Pulgadas"]),
                             TipoPantalla = reader["TipoPantalla"].ToString()
                         };
                         break;
@@ -125,21 +125,21 @@ namespace tienda
                         p = new Heladeras
                         {
                             CapacidadL = Convert.ToInt32(reader["CapacidadL"]),
-                            Tipo = reader["TipoHel"].ToString()
+                            Tipo       = reader["TipoHel"].ToString()
                         };
                         break;
                     default: // Lavarropas
                         p = new Lavarropas
                         {
                             Carga = Convert.ToInt32(reader["Carga"]),
-                            Tipo = reader["TipoLav"].ToString()
+                            Tipo  = reader["TipoLav"].ToString()
                         };
                         break;
                 }
 
-                p.Codigo = Convert.ToInt32(reader["Codigo"]);
-                p.Nombre = reader["Nombre"].ToString();
-                p.Precio = Convert.ToDouble(reader["Precio"]);
+                p.Codigo          = Convert.ToInt32(reader["Codigo"]);
+                p.Nombre          = reader["Nombre"].ToString();
+                p.Precio          = Convert.ToDouble(reader["Precio"]);
                 p.StockDisponible = Convert.ToInt32(reader["Stock"]);
 
                 lista.Add(p);
@@ -172,15 +172,52 @@ namespace tienda
         public static bool Eliminar(int codigo, int sucursalId)
         {
             using var conn = DB.ObtenerConexion();
+            using var tran = conn.BeginTransaction();
 
-            var cmd = new MySqlCommand(@"
-                DELETE FROM Producto
-                WHERE Codigo = @cod AND SucursalId = @sid", conn);
+            try
+            {
+                // Verificar si el producto existe
+                var cmdBuscar = new MySqlCommand(@"
+                    SELECT Id FROM Producto
+                    WHERE Codigo = @cod AND SucursalId = @sid", conn, tran);
 
-            cmd.Parameters.AddWithValue("@cod", codigo);
-            cmd.Parameters.AddWithValue("@sid", sucursalId);
+                cmdBuscar.Parameters.AddWithValue("@cod", codigo);
+                cmdBuscar.Parameters.AddWithValue("@sid", sucursalId);
 
-            return cmd.ExecuteNonQuery() > 0;
+                var resultado = cmdBuscar.ExecuteScalar();
+
+                // Si no existe, salir limpio sin romper nada
+                if (resultado == null)
+                {
+                    tran.Rollback();
+                    return false;
+                }
+
+                int productoId = Convert.ToInt32(resultado);
+
+                // Eliminar primero en las subtablas (por las FK)
+                foreach (var tabla in new[] { "Televisor", "Heladera", "Lavarropas" })
+                {
+                    var cmdSub = new MySqlCommand(
+                        $"DELETE FROM {tabla} WHERE ProductoId = @id", conn, tran);
+                    cmdSub.Parameters.AddWithValue("@id", productoId);
+                    cmdSub.ExecuteNonQuery();
+                }
+
+                // Eliminar de la tabla padre
+                var cmdProd = new MySqlCommand(@"
+                    DELETE FROM Producto WHERE Id = @id", conn, tran);
+                cmdProd.Parameters.AddWithValue("@id", productoId);
+                cmdProd.ExecuteNonQuery();
+
+                tran.Commit();
+                return true;
+            }
+            catch
+            {
+                tran.Rollback();
+                throw;
+            }
         }
 
         // ── Buscar Id interno y stock por código ──────────────

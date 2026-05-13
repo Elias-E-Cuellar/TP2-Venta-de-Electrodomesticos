@@ -90,3 +90,4 @@ C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucurs
 C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.pdb
 C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.genruntimeconfig.cache
 C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\ref\tpunosobreproductossucursal.dll
+C:\Users\Eduar\OneDrive\Escritorio\tp2csharp\tp2csharp\tpunosobreproductossucursal\obj\Debug\net9.0\tpunosobreproductossucursal.sourcelink.json
